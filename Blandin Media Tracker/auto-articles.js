@@ -212,4 +212,14 @@ const AUTO_MENTIONS = [
     tier: 2, prominence: 'headline', sentiment: 'very-positive', pullThrough: 'yes', narrativeRole: 'primary',
     snippet: "A Business North feature marking Blandin Foundation's 85th year traces its roots in Charles Blandin's Grand Rapids paper mill and describes its current focus on rural placemaking, community wealth-building and small communities, with comments from CEO Tuleah Palmer and partner Fairview Grand Itasca.",
   },
+  {
+    id: 'auto-20261105-heartland-heartwork-network',
+    title: 'Introducing Heartland, Heartwork: A Rural Cultural Organizing Network',
+    source: 'Springboard for the Arts', sourceType: 'advocacy',
+    url: 'https://springboardforthearts.org/news/introducing-heartland-heartwork-a-rural-cultural-organizing-network/',
+    date: '2026-11-05', geography: 'state',
+    themes: ['rural-placemaking', 'small-communities'], notable: false, method: 'web-search',
+    tier: 2, prominence: 'body', sentiment: 'positive', pullThrough: 'partial', narrativeRole: 'passing',
+    snippet: "Springboard for the Arts launched a network for rural cultural organizers across Minnesota, starting with a virtual Field School built on the Heartland, Heartwork field guide it developed with Blandin Foundation.",
+  },
 ];
