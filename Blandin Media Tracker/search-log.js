@@ -72,4 +72,5 @@ const SEARCH_LOG = [
     { title: 'Introducing Heartland, Heartwork: A Rural Cultural Organizing Network', url: 'https://springboardforthearts.org/news/introducing-heartland-heartwork-a-rural-cultural-organizing-network/' },
   ] },
   { date: '2026-11-30', found: 0, articles: [] },
+  { date: '2026-12-01', found: 0, articles: [] },
 ];
