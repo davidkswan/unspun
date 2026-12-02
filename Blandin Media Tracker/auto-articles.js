@@ -222,4 +222,14 @@ const AUTO_MENTIONS = [
     tier: 2, prominence: 'body', sentiment: 'positive', pullThrough: 'partial', narrativeRole: 'passing',
     snippet: "Springboard for the Arts launched a network for rural cultural organizers across Minnesota, starting with a virtual Field School built on the Heartland, Heartwork field guide it developed with Blandin Foundation.",
   },
+  {
+    id: 'auto-20261130-free-range-coop-grant',
+    title: 'Free Range Food Co-op receives $250,000 grant',
+    source: 'Grand Rapids Herald-Review', sourceType: 'news',
+    url: 'http://www.grandrapidsmn.com/news/free-range-food-co-op-receives-250-000-grant/article_f22f4495-1750-4ec2-a543-416f1c197094.html',
+    date: '2026-11-30', geography: 'local',
+    themes: ['community-wealth', 'rural-placemaking', 'philanthropy'], notable: false, method: 'web-search',
+    tier: 1, prominence: 'headline', sentiment: 'very-positive', pullThrough: 'yes', narrativeRole: 'primary',
+    snippet: "Blandin Foundation awarded $250,000 to Free Range Food Co-op's capital campaign for a community-owned grocery store in downtown Grand Rapids; owners have raised about $1.25 million toward a $1.5 million goal with a January 2027 deadline.",
+  },
 ];
