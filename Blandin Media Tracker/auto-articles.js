@@ -232,4 +232,14 @@ const AUTO_MENTIONS = [
     tier: 1, prominence: 'headline', sentiment: 'very-positive', pullThrough: 'yes', narrativeRole: 'primary',
     snippet: "Blandin Foundation awarded $250,000 to Free Range Food Co-op's capital campaign for a community-owned grocery store in downtown Grand Rapids; owners have raised about $1.25 million toward a $1.5 million goal with a January 2027 deadline.",
   },
+  {
+    id: 'auto-20261208-blandin-beach-splash-pad',
+    title: 'City council approves proposals for new splash pad, improvements to Blandin Beach',
+    source: 'Grand Rapids Herald-Review', sourceType: 'news',
+    url: 'http://www.grandrapidsmn.com/news/city-council-approves-proposals-for-new-splash-pad-improvements-to-blandin-beach/article_1a1051b5-648f-49b3-99a5-e1a72d35ba4e.html',
+    date: '2026-12-08', geography: 'local',
+    themes: ['rural-placemaking', 'philanthropy'], notable: false, method: 'web-search',
+    tier: 1, prominence: 'body', sentiment: 'positive', pullThrough: 'partial', narrativeRole: 'passing',
+    snippet: "The Grand Rapids City Council approved plans for a splash pad, public restroom and pavilion at Blandin Beach, funded mainly by a Minnesota DNR grant and a Blandin Foundation contribution (reported as $300,000; the city's project page lists $350,000).",
+  },
 ];
