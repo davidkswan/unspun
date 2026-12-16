@@ -31,4 +31,5 @@ const OUTLET_WATCHLIST = [
   { name: 'Grand Rapids Area Community Foundation', domain: 'gracf.org' },
   { name: 'Business North',                domain: 'businessnorth.com' },
   { name: 'Springboard for the Arts',      domain: 'springboardforthearts.org' },
+  { name: 'New York Mills Regional Cultural Center', domain: 'kulcher.org' },
 ];

@@ -242,4 +242,14 @@ const AUTO_MENTIONS = [
     tier: 1, prominence: 'body', sentiment: 'positive', pullThrough: 'partial', narrativeRole: 'passing',
     snippet: "The Grand Rapids City Council approved plans for a splash pad, public restroom and pavilion at Blandin Beach, funded mainly by a Minnesota DNR grant and a Blandin Foundation contribution (reported as $300,000; the city's project page lists $350,000).",
   },
+  {
+    id: 'auto-20261201-new-york-mills-cultural-center',
+    title: 'News Release: Blandin Foundation Invests $100,000 in the Future of the New York Mills Regional Cultural Center',
+    source: 'New York Mills Regional Cultural Center', sourceType: 'advocacy',
+    url: 'https://kulcher.org/news-release-blandin-foundation-invests-in-nym-future/',
+    date: '2026-12-01', geography: 'local',
+    themes: ['rural-placemaking', 'small-communities', 'philanthropy'], notable: false, method: 'web-search',
+    tier: 2, prominence: 'headline', sentiment: 'very-positive', pullThrough: 'yes', narrativeRole: 'primary',
+    snippet: "The New York Mills Regional Cultural Center announced a $100,000 grant from Blandin Foundation's Rural Placemaking Program toward its $2.3 million capital campaign to renovate and expand the center's 1885 building, bringing the campaign past 75% committed.",
+  },
 ];
