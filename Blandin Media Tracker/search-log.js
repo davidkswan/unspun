@@ -97,4 +97,5 @@ const SEARCH_LOG = [
   { date: '2026-12-17', found: 0, articles: [] },
   { date: '2026-12-18', found: 0, articles: [] },
   { date: '2026-12-19', found: 0, articles: [] },
+  { date: '2026-12-20', found: 0, articles: [] },
 ];
