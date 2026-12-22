@@ -252,4 +252,14 @@ const AUTO_MENTIONS = [
     tier: 2, prominence: 'headline', sentiment: 'very-positive', pullThrough: 'yes', narrativeRole: 'primary',
     snippet: "The New York Mills Regional Cultural Center announced a $100,000 grant from Blandin Foundation's Rural Placemaking Program toward its $2.3 million capital campaign to renovate and expand the center's 1885 building, bringing the campaign past 75% committed.",
   },
+  {
+    id: 'auto-20261217-carlton-sardine-club-jazz',
+    title: '‘The Sardine Club’: One of the hottest jazz tickets in Minnesota is in a town of 1,000',
+    source: 'MPR News', sourceType: 'news',
+    url: 'https://www.mprnews.org/story/2026/12/17/the-sardine-club-one-of-the-hottest-jazz-tickets-in-minnesota-is-in-a-town-of-1000',
+    date: '2026-12-17', geography: 'state',
+    themes: ['rural-placemaking', 'small-communities'], notable: false, method: 'web-search',
+    tier: 0, prominence: 'passing', sentiment: 'positive', pullThrough: 'partial', narrativeRole: 'passing',
+    snippet: "MPR News profiled the monthly jazz dinner series at Carlton's Oldenburg House and the arts nonprofit behind it, noting that a Blandin Foundation rural placemaking grant helped the group document its work and create an online resource about the local creative community.",
+  },
 ];
