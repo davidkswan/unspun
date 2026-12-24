@@ -103,4 +103,8 @@ const SEARCH_LOG = [
     { title: '‘The Sardine Club’: One of the hottest jazz tickets in Minnesota is in a town of 1,000', url: 'https://www.mprnews.org/story/2026/12/17/the-sardine-club-one-of-the-hottest-jazz-tickets-in-minnesota-is-in-a-town-of-1000' },
   ] },
   { date: '2026-12-23', found: 0, articles: [] },
+  { date: '2026-12-24', found: 2, articles: [
+    { title: 'Former Calumet bank building becomes community, business hub', url: 'https://www.businessnorth.com/news_from_the_iron_range/former-calumet-bank-building-becomes-community-and-business-hub/article_9bb7353a-1031-4c3f-8780-6c298f5c6fe0.html' },
+    { title: 'Bright Spot: CHAIR scares with \'Nightmare Before Christmas\' haunted opera house', url: 'https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-18/bright-spot-chair-scares-with-nightmare-before-christmas-haunted-opera-house' },
+  ] },
 ];
