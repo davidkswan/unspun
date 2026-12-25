@@ -107,4 +107,7 @@ const SEARCH_LOG = [
     { title: 'Former Calumet bank building becomes community, business hub', url: 'https://www.businessnorth.com/news_from_the_iron_range/former-calumet-bank-building-becomes-community-and-business-hub/article_9bb7353a-1031-4c3f-8780-6c298f5c6fe0.html' },
     { title: 'Bright Spot: CHAIR scares with \'Nightmare Before Christmas\' haunted opera house', url: 'https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-18/bright-spot-chair-scares-with-nightmare-before-christmas-haunted-opera-house' },
   ] },
+  { date: '2026-12-25', found: 1, articles: [
+    { title: 'County gains ground on broadband, slips in rankings', url: 'http://www.timberjay.com/stories/county-gains-ground-on-broadband-slips-in-rankings,53724' },
+  ] },
 ];

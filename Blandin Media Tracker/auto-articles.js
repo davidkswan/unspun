@@ -282,4 +282,14 @@ const AUTO_MENTIONS = [
     tier: 1, prominence: 'passing', sentiment: 'neutral', pullThrough: 'partial', narrativeRole: 'passing',
     snippet: "KAXE's morning show featured a holiday haunted-house event by the Iron Range arts group CHAIR at the historic Lyric Opera House in Virginia, and noted the group's recent grant from Blandin Foundation.",
   },
+  {
+    id: 'auto-20261224-county-broadband-rankings',
+    title: 'County gains ground on broadband, slips in rankings',
+    source: 'The Timberjay', sourceType: 'news',
+    url: 'http://www.timberjay.com/stories/county-gains-ground-on-broadband-slips-in-rankings,53724',
+    date: '2026-12-24', geography: 'local',
+    themes: ['broadband'], notable: false, method: 'web-search',
+    tier: 2, prominence: 'body', sentiment: 'neutral', pullThrough: 'partial', narrativeRole: 'source',
+    snippet: "Drawing on the annual county profiles from Blandin Foundation's Blandin on Broadband blog, the Timberjay reported that St. Louis County's 100/20 broadband coverage rose to 84.75% of households while its statewide rank slipped to 66th; Cook County climbed to 29th and Itasca County to 24th.",
+  },
 ];
