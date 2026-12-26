@@ -292,4 +292,14 @@ const AUTO_MENTIONS = [
     tier: 2, prominence: 'body', sentiment: 'neutral', pullThrough: 'partial', narrativeRole: 'source',
     snippet: "Drawing on the annual county profiles from Blandin Foundation's Blandin on Broadband blog, the Timberjay reported that St. Louis County's 100/20 broadband coverage rose to 84.75% of households while its statewide rank slipped to 66th; Cook County climbed to 29th and Itasca County to 24th.",
   },
+  {
+    id: 'auto-20261028-calumet-depot-new-home',
+    title: 'A new home found for historic depot in Calumet',
+    source: 'Mesabi Tribune', sourceType: 'news',
+    url: 'https://www.mesabitribune.com/news/local/a-new-home-found-for-historic-depot-in-calumet/article_4dc39e22-16e5-4b17-aa2c-347c6ae39f83.html',
+    date: '2026-10-28', geography: 'local',
+    themes: ['rural-placemaking', 'small-communities'], notable: false, method: 'web-search',
+    tier: 1, prominence: 'body', sentiment: 'positive', pullThrough: 'partial', narrativeRole: 'source',
+    snippet: "The Mesabi Tribune reported that Calumet plans to move its historic depot to the Calumet Square site because the state will not renew the lease on its current land. It noted that Blandin Foundation provided most of the funding for the Calumet Square project and is helping with future funding.",
+  },
 ];

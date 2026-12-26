@@ -110,4 +110,7 @@ const SEARCH_LOG = [
   { date: '2026-12-25', found: 1, articles: [
     { title: 'County gains ground on broadband, slips in rankings', url: 'http://www.timberjay.com/stories/county-gains-ground-on-broadband-slips-in-rankings,53724' },
   ] },
+  { date: '2026-12-26', found: 1, articles: [
+    { title: 'A new home found for historic depot in Calumet', url: 'https://www.mesabitribune.com/news/local/a-new-home-found-for-historic-depot-in-calumet/article_4dc39e22-16e5-4b17-aa2c-347c6ae39f83.html' },
+  ] },
 ];
