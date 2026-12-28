@@ -114,4 +114,7 @@ const SEARCH_LOG = [
     { title: 'A new home found for historic depot in Calumet', url: 'https://www.mesabitribune.com/news/local/a-new-home-found-for-historic-depot-in-calumet/article_4dc39e22-16e5-4b17-aa2c-347c6ae39f83.html' },
   ] },
   { date: '2026-12-27', found: 0, articles: [] },
+  { date: '2026-12-28', found: 1, articles: [
+    { title: 'Tolkkinen: We like to think we’re capitalists in rural Minnesota. Here’s the truth.', url: 'https://www.startribune.com/broadband-greater-minnesota-co-ops/601934516' },
+  ] },
 ];

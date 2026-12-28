@@ -302,4 +302,14 @@ const AUTO_MENTIONS = [
     tier: 1, prominence: 'body', sentiment: 'positive', pullThrough: 'partial', narrativeRole: 'source',
     snippet: "The Mesabi Tribune reported that Calumet plans to move its historic depot to the Calumet Square site because the state will not renew the lease on its current land. It noted that Blandin Foundation provided most of the funding for the Calumet Square project and is helping with future funding.",
   },
+  {
+    id: 'auto-20261207-tolkkinen-broadband-coops',
+    title: 'Tolkkinen: We like to think we’re capitalists in rural Minnesota. Here’s the truth.',
+    source: 'Star Tribune', sourceType: 'news',
+    url: 'https://www.startribune.com/broadband-greater-minnesota-co-ops/601934516',
+    date: '2026-12-07', geography: 'state',
+    themes: ['broadband'], notable: false, method: 'web-search',
+    tier: 0, prominence: 'passing', sentiment: 'neutral', pullThrough: 'partial', narrativeRole: 'passing',
+    snippet: "Columnist Karen Tolkkinen argued that member-owned co-ops, such as Arrowhead Cooperative in Cook County and East Central Energy, brought broadband to parts of rural Minnesota that large providers passed over. Included as thematic coverage of rural broadband.",
+  },
 ];
