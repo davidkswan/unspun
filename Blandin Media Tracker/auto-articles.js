@@ -312,4 +312,14 @@ const AUTO_MENTIONS = [
     tier: 0, prominence: 'passing', sentiment: 'neutral', pullThrough: 'partial', narrativeRole: 'passing',
     snippet: "Columnist Karen Tolkkinen argued that member-owned co-ops, such as Arrowhead Cooperative in Cook County and East Central Energy, brought broadband to parts of rural Minnesota that large providers passed over. Included as thematic coverage of rural broadband.",
   },
+  {
+    id: 'auto-20261218-gracf-year-in-review',
+    title: '2026 Year in Review: Celebrating Community Impact',
+    source: 'Grand Rapids Area Community Foundation', sourceType: 'advocacy',
+    url: 'https://gracf.org/2026-year-in-review/',
+    date: '2026-12-18', geography: 'local',
+    themes: ['community-wealth', 'philanthropy'], notable: false, method: 'web-search',
+    tier: 1, prominence: 'body', sentiment: 'positive', pullThrough: 'yes', narrativeRole: 'source',
+    snippet: "The community foundation's annual recap credited Blandin Foundation support for two endowment matching initiatives launched in 2026: up to $25,000 each for eight local nonprofits and up to $50,000 each for six Area Community Funds.",
+  },
 ];

@@ -117,4 +117,7 @@ const SEARCH_LOG = [
   { date: '2026-12-28', found: 1, articles: [
     { title: 'Tolkkinen: We like to think we’re capitalists in rural Minnesota. Here’s the truth.', url: 'https://www.startribune.com/broadband-greater-minnesota-co-ops/601934516' },
   ] },
+  { date: '2026-12-29', found: 1, articles: [
+    { title: '2026 Year in Review: Celebrating Community Impact', url: 'https://gracf.org/2026-year-in-review/' },
+  ] },
 ];
